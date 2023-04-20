@@ -1,2 +1,0 @@
-This installer is responsible for the main purpose of this plugin – adding new payment methods. For each of the supported payment methods there is related class in the name of that payment method. These classes are located under PaymentMethod folder. An abstract class named PaymentMethod.php is created to be extended by these classes. It has following properties to be set in each of the (child) classes:
-
