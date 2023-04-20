@@ -2,15 +2,37 @@
 The plugin development documentation and tutorials for Shopware 6 emphasize that the starting point of plugin development is this class, which has different methods for each of the corresponding plugin lifecycle scenarios: `install`, `update`, `uninstall`, `activate`, `deactivate`.
 
 We have chosen to use the dedicated **Installer class** approach, which allows for the installation of various components and behavior during respective plugin lifecycle events. Each installer may have its own lifecycle methods implemented. Our plugin currently includes the following installers:
-* [Payment Method Installer](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Payment-Method-Installer)
-* Custom Field Installer
-* Rule Installer
+* [Payment Method Installer](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki#payment-method-installer)
+* [Custom Field Installer](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki#custom-field-installer)
+* [Rule Installer](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki#rule-installer)
 
 The purpose of these methods is to generate new database entries to fulfill the requirements of the plugin. These entries can be updated when required. To facilitate this, we use hard-coded unique hex UUIDs for the primary keys. This makes it easier to use the `upsert` method of the `EntityRepositoryInterface` for any necessary updates.
 
 
 ## Payment Method Installer
-This installer is responsible for the main purpose of this plugin – adding new payment methods. For each of the supported payment methods there is related class in the name of that payment method. These classes are located under PaymentMethod folder. An abstract class named PaymentMethod.php is created to be extended by these classes. It has following properties to be set in each of the (child) classes:
+This installer is responsible for the main purpose of this plugin – adding new payment methods. For each of the supported payment methods there is related class in the name of that payment method. These classes are located under `PaymentMethod` folder. An abstract class named `PaymentMethod.php` is created to be extended by these classes. It has following properties to be set in each of the (child) classes:
+
+* `id` – Uniquely generated hex UUID to be PK of the payment method.
+* `handler` – Associated Payment Method Handler class which is either `Asynchronous` or `Synchronous`. This is where we start to implement what will happen when corresponding payment method is selected in checkout page. Depending on payment method’s behavior, handler class needs to implement `AsynchronousPaymentHandlerInterface` or `SynchronousPaymentHandlerInterface`. Detailed explanation can be found on SW 6 plugin development documentation.
+* `name` – Name of the payment method to be shown to both shop owner (admin) and storefront customer. 
+* `shortname` – Used in Better Payment REST API requests as value of payment_type parameter. It will be stored in `customfields` column of `payment_method_translation` table to be retrieved on demand. 
+* `translations` – currently we are adding payment method info in following languages with their corresponding locale keys: German (de-DE), English (en-GB). If it is required to support other languages, new keys with translations can be added here. 
+
+
+## Plugin lifecycles
+* install
+* activate
+* update
+* deactivate
+* uninstall
+
+
+## Custom Field Installer
+In SW6 custom fields are combined into custom field sets. Currently we have only `Customer` custom field set that contains `gender` info to be used for risk checks, if activated. Data structure for both custom field sets and custom fields is determined by SW6 documentation. This installer currently has only `install` lifecycle method implemented, others can be added later if required.
+
+
+## Rule Installer
+This is used for restricting payment method for being whether B2C or B2B type. Data structure is determined by SW6 documentation. This installer currently has only `install` lifecycle method implemented, others can be added later if required.
 
 
 ## Webhook
