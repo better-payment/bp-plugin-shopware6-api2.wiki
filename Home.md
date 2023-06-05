@@ -49,7 +49,7 @@ These are the independent helper classes which is used in various functionalitie
 1. `BetterPaymentClient.php` - this class helps us to generate parameters and send Better Payment API request as required.
 2. `ConfigReader.php` - this class uses `SystemConfigService` to fetch plugin configuration values during runtime.
 3. `OrderParametersReader.php` - this class extracts order parameters from Shopware order transaction which are requried and/or optional for `/rest/payment` endpoint of Better Payment API. 
-4. `PaymentStatusMapper.php` - this class basically converts Better Payment payment transaction statuses to Shopware internal payment statuses. 
+4. `PaymentStatusMapper.php` - this class basically converts Better Payment payment transaction statuses to internal Shopware payment statuses. 
 
 ## Dependency Injection
 Few words about it. Nothing special is done apart from official SW6 plugin documentation. All definitions are collected in `Resources/config/services.xml` file. 
