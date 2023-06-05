@@ -1,0 +1,1 @@
+This is how to add new white label.
