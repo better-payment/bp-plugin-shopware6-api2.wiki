@@ -65,6 +65,26 @@ Currently only api_url parameter from .json file is used along with API keys whi
 
 
 ## Composer file (composer.json)
+The `composer.json` file is an essential part of a Shopware 6 plugin. It is used to manage the dependencies and define the metadata of the plugin. Here's a brief overview of the key aspects of the `composer.json` file in a Shopware 6 plugin:
+
+1. Package Name and Version:
+   - The `name` field specifies the unique name of the plugin package. It typically follows the format `vendor-name/plugin-name`.
+   - The `version` field denotes the version of the plugin.
+
+2. Autoload Configuration:
+   - The `autoload` section is used to specify the autoloading mechanism for the plugin's PHP classes.
+   - The `psr-4` key maps the namespace prefix to the corresponding source directory. This allows Shopware to autoload the plugin's classes.
+
+3. Plugin Metadata:
+   - The `extra` section is used to provide additional metadata about the plugin.
+   - The `shopware-plugin-class` key specifies the fully qualified class name of the plugin's main class.
+   - The `label` key defines the human-readable label or name of the plugin.
+
+4. Dependencies:
+   - The `require` section lists the dependencies required by the plugin. These can be other Shopware 6 plugins or external libraries.
+   - The `composer/installers` package is typically included as a dependency to ensure the correct installation path for the plugin within the Shopware installation.
+
+The `composer.json` file plays a crucial role in managing the dependencies, autoloading, and metadata of a Shopware 6 plugin. It enables easy installation, dependency resolution, and integration of the plugin into the Shopware system.
 
 
 ## HOW TOs
