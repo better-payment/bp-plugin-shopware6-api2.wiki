@@ -73,6 +73,6 @@ Currently only api_url parameter from .json file is used along with API keys whi
 
 
 ## Helpful links
-* Shopware 6 developer documentation
-* Shopware 6 developer tutorial(s)
-* Vue JS component library
+* [Shopware 6 developer documentation](https://developer.shopware.com/docs/)
+* [Shopware 6 developer tutorial(s)](https://academy.shopware.com/collections)
+* [Vue JS component library](https://academy.shopware.com/collections) 
