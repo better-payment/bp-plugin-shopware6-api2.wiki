@@ -70,7 +70,7 @@ Currently only api_url parameter from .json file is used along with API keys whi
 ## HOW TOs
 * How to add new language support?
 * How to add new payment method?
-* How to add new whitelabel?
+* [How to add new whitelabel?](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/How-to-add-new-white-label)
 * [How to add new plugin configuration option?](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/How-to-add-new-plugin-configuration-option)
 
 
