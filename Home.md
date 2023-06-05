@@ -53,9 +53,9 @@ Few words about it. Nothing special is done apart from official SW6 plugin docum
 ## Resources folder
 ## Administration view(s)
 ## Translation: administration, storefront, DB labels
-## Config (config.xml)
-
-
+## Plugin Configuration
+Apart from base and keys section, we have specific section for each of the Payment Method where configuration needs to be done. `config.xml` is the place to define these config options as provided in documentation. The configuration values entered by the shop owner are stored in the database and can be accessed by the plugin at runtime. Language support can be be added here by using `lang="de-DE"` attribute on 
+title, label and helptext tags. 
 ## Whitelabels
 Whitelabel support is configured by help of `Resources/data/whitelabels.json` file. List of whitelabels are added in `Resources/config/config.xml` file to be chosen by shop owner (admin) during plugin configuration. 
 
