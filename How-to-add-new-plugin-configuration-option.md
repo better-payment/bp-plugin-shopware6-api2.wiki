@@ -10,3 +10,5 @@ In order to add new configuration option, we need to add new key name within `<n
 
 _Example:_
 If in `config.xml` file we have something like `<name>invoiceB2BRiskCheckAgreement</name>`, then we are required to add `public const INVOICE_B2B_RISK_CHECK_AGREEMENT = 'invoiceB2BRiskCheckAgreement';` to `ConfigReader.php` file.
+
+Also do not forget to add language support where necessary using the same tag, but with `lang=""` attribute.
