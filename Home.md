@@ -64,7 +64,7 @@ Whitelabel support is configured by help of `Resources/data/whitelabels.json` fi
 Currently only api_url parameter from .json file is used along with API keys which also added in plugin config. Later on, reference to corresponding whitelabel’s dashboard can be provided somewhere in admin panel of Shopware via dash_url parameter from the .json file. 
 
 
-## Composer file (composer.json)
+## Composer file
 The `composer.json` file is an essential part of a Shopware 6 plugin. It is used to manage the dependencies and define the metadata of the plugin. Here's a brief overview of the key aspects of the `composer.json` file in a Shopware 6 plugin:
 
 1. Package Name and Version:
