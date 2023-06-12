@@ -43,6 +43,23 @@ Requests made to this endpoint is validated by checksum verification before upda
 Note the line added to `routes.xml` file for activating routing in all Controller classes inside the Controller folder. Check SW6 plugin development documentation for more details about Controllers and routing.
 
 ## Event Subscribers
+
+Some of the functionalities of the plugin are implemented using Event Subscribers. These include both Storefront and Administration functionalities. 
+
+Storefront functionalities are:
+- Showing additional form fields for specific payment method during payment process (for example: SEPADirectDebit, SEPADirectDebitB2B, Invoice, InvoiceB2B). This is implemented by CheckoutConfirmEventSubscriber class.
+- Showing some instructions for specific payment method after payment process completed (for example: Invoice, InvoiceB2B). This is implemented by CheckoutFinishEventSubscriber class.
+- Passing custom fields data from registration/profile page of customers to be stored in DB (for example: gender). This is implemented by MappingRegisterCustomer event subscriber class. 
+
+
+Administration functionalities are:
+- Setting some system configuration flags after plugin install (for example: showPhoneNumberField, showAccountTypeSelection). This is implemented by PluginPostActivateEventSubscriber class.
+- Setting some system configuration flags depending on current values of plugin configuration options (for example: showBirthdayField, making gender field required in registration/profile pages). This is implemented by  PluginConfigChangedEventSubscriber class.
+- Sending automatic capture request when shop owner creates/sends an invoice document. This is implemented by OrderInvoiceDocumentCreatedEventSubscriber class.
+
+Note: Some of the Event Subscribers' logic are dependent on plugin configuration options. In order to add new Event Subscriber, it is only required to detect correct event. To see list of events and how to find them you can refer to the Shopware developer documentation. 
+
+
 ## Util (Helper) classes
 These are the independent helper classes which is used in various functionalities of plugin. Currently we have 4 helper classes:
 
