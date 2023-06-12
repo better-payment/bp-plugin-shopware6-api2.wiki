@@ -57,7 +57,7 @@ Administration functionalities are:
 - Setting some system configuration flags depending on current values of plugin configuration options (for example: showBirthdayField, making gender field required in registration/profile pages). This is implemented by  PluginConfigChangedEventSubscriber class.
 - Sending automatic capture request when shop owner creates/sends an invoice document. This is implemented by OrderInvoiceDocumentCreatedEventSubscriber class.
 
-Note: Some of the Event Subscribers' logic are dependent on plugin configuration options. In order to add new Event Subscriber, it is only required to detect correct event. To see list of events and how to find them you can refer to the Shopware developer documentation. 
+_Note_: Some of the Event Subscribers' logic are dependent on plugin configuration options. In order to add new Event Subscriber, it is only required to detect correct event. To see list of events and how to find them you can refer to the Shopware developer documentation. 
 
 
 ## Util (Helper) classes
