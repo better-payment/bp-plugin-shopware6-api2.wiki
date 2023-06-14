@@ -81,36 +81,35 @@ You can look for this folder's structure and their corresponding details more in
 - `snippet`: this directory is used to store translation files for internationalization. It contains subdirectories for each supported locale, and within each locale directory, there are files with translation key-value pairs.
 - `views`: this directory contains the template files used to render and/or extend frontend views. These template files are usually written in Twig, the template engine used by Shopware 6. It has mandatory `storefront` folder, which should have exactly same file/folder structure as in Shopware's core storefront. Aditionally, we have created custom folder named `betterpayment` which contains Twig templates, that are used/included in components of storefront folder. Again better to check Shopware 6 developer documentation for how to extend storefront views. 
 
-## Internationalization in Shopware 6 Plugin
+## Internationalization
 
-When it comes to internationalization in Shopware 6, there are three key areas to consider: database labels for entities, storefront snippets, and admin snippets. Each of these areas requires specific approaches for proper internationalization.
+When it comes to internationalization in Shopware 6 plugin, there are three key areas to consider: database labels for entities, storefront snippets, and admin snippets. Each of these areas requires specific approaches for proper internationalization.
 
 #### 1. Database Labels for Entities
 
 - In Shopware 6, entities can have translatable properties, allowing you to store different values for different locales.
-- To enable translatable properties for an entity, you need to define the properties as translatable in the associated entity definition (e.g., using the `translated` property in the entity definition file).
-- Once translatable properties are defined, you can access and set their values for different locales using the appropriate translation API methods.
-- It's important to ensure that any user-facing content stored in the database, such as product names or descriptions, is properly translated using the translatable properties.
+- To enable translatable properties for an entity, you need to define the properties as translatable in the associated entity definition (e.g., using the `translated` property - label/locale in the entity definition file).
+- Once translatable properties are defined, you can access and set their values for different locales using the appropriate translation methods.
 
 #### 2. Storefront Snippets
 
 - Storefront snippets are used to translate text strings displayed in the storefront.
-- You can define snippets in YAML or JSON files within the `Resources/snippets` directory of your plugin.
-- Each snippet file represents a specific locale and contains key-value pairs for translations.
+- You can define snippets in JSON files within the `Resources/snippet` directory of the plugin.
+- Each snippet folder/file represents a specific locale and contains key-value pairs for translations.
 - Snippet keys are used in your templates or PHP code, and Shopware automatically resolves them to the corresponding translation based on the active locale.
-- To use a snippet, you can access it using the `snippet` filter or the `|trans` filter in Twig templates.
+- To use a snippet, you can access it using the `|trans` filter in Twig templates.
 
 #### 3. Admin Snippets
 
 - Admin snippets are used to translate text strings displayed in the Shopware administration area.
-- Admin snippets are defined in YAML or JSON files within the `Resources/snippets` directory of your plugin, specifically in the `administration` subdirectory.
+- Admin snippets are defined in JSON files within the `Resources/app/administration/src/snippet` directory of your plugin.
 - Similar to storefront snippets, admin snippets also use key-value pairs for translations.
-- Admin snippets should be organized in separate files based on the administration module or component they belong to.
+- Admin snippets should be organized in a proper way based on the administration module or component they belong to. We chose to store them in single file, but separate using module/component keys in json file.
 - To use an admin snippet, you can access it using the `tc` (translation component) filter in Vue.js templates or the `$tc` method in JavaScript code.
 
 In both storefront and admin snippets, you can handle placeholders, variables, and pluralization by utilizing the appropriate features provided by the translation engine.
 
-Remember to properly organize and structure your snippet files, keeping them segregated by locale and area (storefront or administration) to ensure clarity and maintainability.
+Remember to properly organize and structure your snippet files, keeping them segregated by locale (storefront or administration) to ensure clarity and maintainability.
 
 By effectively leveraging translatable properties, storefront snippets, and admin snippets, you can achieve comprehensive internationalization support in your Shopware 6 plugin, making it accessible and usable for users across different locales and languages.
 
