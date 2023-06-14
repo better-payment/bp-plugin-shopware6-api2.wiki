@@ -73,7 +73,14 @@ Few words about it. Nothing special is done apart from official SW6 plugin docum
 
 
 ## Resources folder
-## Administration view(s)
+You can look for this folder's structure and their corresponding details more in depth from Shopware developer documentation. Here just need to note following folders:
+
+- `app/administration`: components that are used to add/extend functionilties of administration part of Shopware 6 by Vue.js (for example: refund, capture)
+- `data`: json data of whitelabels
+- `public`: this directory is used to store publicly accessible files like JavaScript, CSS, or image assets. These files can be referenced and loaded directly by the browser. In our case builded Vue.js components are located here. You can look for how to build administration views in Shopware 6 documentation.
+- `snippet`: this directory is used to store translation files for internationalization. It contains subdirectories for each supported locale, and within each locale directory, there are files with translation key-value pairs.
+- `views`: this directory contains the template files used to render and/or extend frontend views. These template files are usually written in Twig, the template engine used by Shopware 6. It has mandatory `storefront` folder, which should have exactly same file/folder structure as in Shopware's core storefront. Aditionally, we have created custom folder named `betterpayment` which contains Twig templates, that are used/included in components of storefront folder. Again better to check Shopware 6 developer documentation for how to extend storefront views. 
+
 ## Translation: administration, storefront, DB labels
 
 ## Plugin Configuration
