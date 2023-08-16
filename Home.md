@@ -1,3 +1,9 @@
+![Better Payment Logo](https://i0.wp.com/www.betterpayment.de/wp-content/uploads/2020/02/Better_Payment-v1-a-e1587713111729.png?ssl=1)
+
+Welcome to the Wiki page of the Better Payment's Shopware 6 plugin. Plugin works with all of Better Payment's white-label partner companies' APIs and you can find both technical and merchant documentation below.
+
+
+
 ## Plugin Base Class
 The plugin development documentation and tutorials for Shopware 6 emphasize that the starting point of plugin development is this class, which has different methods for each of the corresponding plugin lifecycle scenarios: `install`, `update`, `uninstall`, `activate`, `deactivate`.
 
