@@ -1,1 +1,1 @@
-Support: helpdesk@betterpayment.de
+Support: helpdesk@betterpayment.de | Phone: +49-30-57701010

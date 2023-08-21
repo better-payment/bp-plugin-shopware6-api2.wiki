@@ -1,0 +1,1 @@
+If you found an issue with our plugin, or have a feature request, you can choose to either open an issue in our [repository's issue board](https://github.com/better-payment/bp-plugin-shopware6-api2/issues), or contact our support.

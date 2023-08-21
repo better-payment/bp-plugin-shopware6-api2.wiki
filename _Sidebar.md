@@ -5,7 +5,7 @@ Better Payment Plugin
 
 ## Start Here
 
-- [Account Setup]()
+- [Account Setup](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Account-setup)
 
 ## Installation
 
@@ -14,28 +14,37 @@ Better Payment Plugin
 ## Configuration
 
 - [Plugin Configuration](Plugin-configuration)
+- [Webhooks](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Webhooks)
 
 ## Payment Methods
-- [Credit Card]()
-- [SEPA Direct Debit B2C]()
-- [SEPA Direct Debit B2B]()
-- [Invoice B2C]()
-- [Invoice B2B]()
-- [PayPal]()
-- [Paydirekt]()
-- [Sofort]()
+
+- [Credit Card](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Credit-card)
+- [SEPA Direct Debit B2C](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Sepa-b2c)
+- [SEPA Direct Debit B2B](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Sepa-b2b)
+- [Invoice B2C](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Invoice-b2c)
+- [Invoice B2B](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Invoice-b2b)
+- [PayPal](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Paypal)
+- [Paydirekt](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Paydirekt)
+- [Sofort](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Sofort)
+- [Additional Payment Methods](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Additional-payment-methods)
+
+## Payment Actions
+
+- [Refunds](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Refunds)
+- [Captures](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Captures)
 
 ## Risk Checks
 
-- [Risk Check Flows]()
-- [Collection of DOB]()
-- [Collection of Gender]()
+- [Risk Check Flows](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Risk-check-flows)
+- [Collection of DOB](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Collection-of-dob)
+- [Collection of Gender](Collection-of-gender)
 
 ## Developer Guide
 
-- [Technical Documentation for Contributors]()
+- [Technical Documentation for Contributors](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Technical-docs)
 
 ## Help
-- [Opening an issue]()
-- [Support]()
-- [Compatibility Issues]()
+
+- [Opening an issue](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Opening-an-issue)
+- [Support](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Support)
+- [Compatibility Issues](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Compatability-issues)
