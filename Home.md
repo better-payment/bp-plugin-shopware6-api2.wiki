@@ -8,7 +8,7 @@ If you are a contributing developer, we suggest you go through all available doc
 
 ## Start Here
 
-- [Account Setup](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Account-setup.md)
+- [Account Setup](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Account-setup)
 
 ## Installation
 
