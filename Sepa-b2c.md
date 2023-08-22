@@ -10,6 +10,12 @@ Once they payment is made after passing risk checks, it will be cleared the next
 
 You should expect to receive status updates for a SEPA transaction within 3 to 4 days of payment being created.
 
+## Test Data
+
+|IBAN|BIC|
+|---|---|
+|DE89370400440532013000|COBADEFFXXX|
+
 ## What to consider?
 
 This payment method should work without any considerations.
