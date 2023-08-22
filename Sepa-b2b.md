@@ -2,8 +2,6 @@
 
 Make sure the plugin is installed, payment method is added to your sales channels and is activated in your Better Payment dashboard.
 
-Collection of DOB or Gender should be enabled, if risk checks are enabled for this payment method in your Better Payment dashboard and requires these fields.
-
 ## Payment Flow
 
 Once the customers reach to checkout page they will need to accept the terms and conditions of the legal SEPA mandate text and then enter their IBAN and BIC(optional) to perform the payment.
