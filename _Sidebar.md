@@ -15,6 +15,7 @@ Better Payment Plugin
 
 - [Plugin Configuration](Plugin-configuration)
 - [Webhooks](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Webhooks)
+- [Supported Languages](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Supported-languages)
 
 ## Payment Methods
 

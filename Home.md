@@ -18,6 +18,7 @@ If you are a contributing developer, we suggest you go through all available doc
 
 - [Plugin Configuration](Plugin-configuration)
 - [Webhooks](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Webhooks)
+- [Supported Languages](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Supported-languages)
 
 ## Payment Methods
 
