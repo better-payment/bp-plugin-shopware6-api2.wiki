@@ -177,7 +177,14 @@ All language strings are located in corresponding snippet files for both storefr
 
 3. Create a new payment method handler class in `PaymentHandler` folder. Depending on which type of payment method is it in Better Payment system, it should implement either `AsynchronousPaymentHandlerInterface` or `SynchronousPaymentHandlerInterface`. You can check Shopware 6 developer documentation for details in this. Also you can check already added payment methods for each type.
 
-4. It is also required to register this PaymentHandler class in `services.xml` with either `shopware.payment.method.async` or `shopware.payment.method.sync` tag.
+4. It is also required to register this PaymentHandler class in `services.xml` with either `shopware.payment.method.async` or `shopware.payment.method.sync` tag
+```xml
+<service id="BetterPayment\PaymentHandler\CreditCardHandler">
+    ...
+
+    <tag name="shopware.payment.method.async" />
+</service>
+```
 
 5. Create a new payment method class in `PaymentMethod` folder. It should extend abstract `PaymentMethod.php` class, which should have following class structure taken from Credit Card payment method:
 
