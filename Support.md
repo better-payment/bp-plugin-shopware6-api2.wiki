@@ -1,1 +1,1 @@
-You can either mail helpdesk@betterpayment.de, open an issue in [our issue board](https://github.com/better-payment/bp-plugin-shopware6-api2/issues) or call **+49 30-5770-1010** for more urgent matters.
+You can either mail helpdesk@betterpayment.de, open an issue in [our issue board](https://github.com/better-payment/bp-plugin-shopware6-api2/issues).
