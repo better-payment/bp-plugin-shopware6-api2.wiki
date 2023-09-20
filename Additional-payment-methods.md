@@ -4,6 +4,7 @@ We have currently integrated the payment methods most used with our Shopware 6 c
 - SEPA Direct Debit
 - Invoice
 - Paydirekt
+- Giropay
 - PayPal
 - Sofort
 
