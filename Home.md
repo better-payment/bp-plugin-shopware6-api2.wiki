@@ -29,6 +29,7 @@ If you are a contributing developer, we suggest you go through all available doc
 - [Invoice B2B](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Invoice-b2b)
 - [PayPal](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Paypal)
 - [Paydirekt](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Paydirekt)
+- [Giropay](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Giropay)
 - [Sofort](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Sofort)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Additional-payment-methods)
 
