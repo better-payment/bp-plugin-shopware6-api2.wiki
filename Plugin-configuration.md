@@ -17,6 +17,7 @@ To help you make the most of these settings, we have provided a detailed explana
 
 |Config|Default|Description|
 |---|---|---|
+|API URL|https://testapi.betterpayment.de|You can find your test API URL in the test dashboard of the payment provider|
 |API KEY||You can find your test API key in the test dashboard of the payment provider|
 |OUTGOING KEY||You can find your test OUTGOING key in the test dashboard of the payment provider|
 |INCOMING KEY||You can find your test INCOMING key in the test dashboard of the payment provider|
@@ -25,6 +26,7 @@ To help you make the most of these settings, we have provided a detailed explana
 
 |Config|Default|Description|
 |---|---|---|
+|API URL|https://api.betterpayment.de|You can find your production API URL in the production dashboard of the payment provider|
 |API KEY||You can find your production API key in the production dashboard of the payment provider|
 |OUTGOING KEY||You can find your production OUTGOING key in the production dashboard of the payment provider|
 |INCOMING KEY||You can find your production INCOMING key in the production dashboard of the payment provider|
