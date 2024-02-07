@@ -2,6 +2,7 @@ In order to use the plugin, you would have to first create an account with Bette
 
 Once that is in place, you can access your:
 
+- API_URL
 - API_KEY
 - OUTGOING_KEY
 - INCOMING_KEY
