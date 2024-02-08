@@ -11,7 +11,6 @@ To help you make the most of these settings, we have provided a detailed explana
 |Config|Default|Description|
 |---|---|---|
 |Environment|Test|Select test for testing purposes. Use production only for your live shops|
-|Select your payment provider|Better Payment|Your payment service provider.|
 
 ### Test Credential Configuration
 
