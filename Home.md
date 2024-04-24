@@ -31,6 +31,7 @@ If you are a contributing developer, we suggest you go through all available doc
 - [Paydirekt](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Paydirekt)
 - [Giropay](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Giropay)
 - [Sofort](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Sofort)
+- [Request to Pay](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Requesttopay)
 - [Additional Payment Methods](https://github.com/better-payment/bp-plugin-shopware6-api2/wiki/Additional-payment-methods)
 
 ## Payment Actions
