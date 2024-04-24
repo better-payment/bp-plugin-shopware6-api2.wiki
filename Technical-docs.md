@@ -247,6 +247,10 @@ public const PAYMENT_METHODS = [
     ];
 ```
 
+7. Finally, go and add payment method specific refund card info to snippet (lang) files under `betterpayment.refund.labels.paymentMethodsInfo` key and utilize it in refund card html file:
+* admin snippets: `src/Resources/app/administration/src/snippet`
+* refund card html file: `src/Resources/app/administration/src/refund/refund-card.html.twig`
+
 ### How to add a new whitelabel?
 
 1. `src/Resources/data/whitelabels.json` - Pay attention to previously added json data, need to add new data with same structure. First key of the json data is shortname for the whitelabel. Better Payment tech team can provide you this value.
