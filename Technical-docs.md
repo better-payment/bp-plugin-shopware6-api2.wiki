@@ -251,6 +251,11 @@ public const PAYMENT_METHODS = [
 * admin snippets: `src/Resources/app/administration/src/snippet`
 * refund card html file: `src/Resources/app/administration/src/refund/refund-card.html.twig`
 
+> Don't forget to build administration js files, after making any changes in administration part.
+> ```bash
+> bin/build-administration.sh
+> ```
+
 ### How to add a new whitelabel?
 
 1. `src/Resources/data/whitelabels.json` - Pay attention to previously added json data, need to add new data with same structure. First key of the json data is shortname for the whitelabel. Better Payment tech team can provide you this value.
