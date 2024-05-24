@@ -75,7 +75,6 @@ These are the independent helper classes which is used in various functionalitie
 You can look for this folder's structure and their corresponding details more in depth from Shopware developer documentation. Few notes on the folder structure:
 
 * `app/administration`: components that are used to add/extend functionilties of administration part of Shopware 6 in Vue.js (for example: refund, capture)
-* `data`: json data of whitelabels
 * `public`: this directory is used to store publicly accessible files like JavaScript, CSS, or image assets. These files can be referenced and loaded directly by the browser. Vue.js components built by us are located here. You can look for how to build administration views in Shopware 6 documentation.
 * `snippet`: this directory is used to store translation files for internationalization. It contains subdirectories for each supported locale, and within each locale directory, there are files with translation key-value pairs.
 * `views`: this directory contains the template files used to render and/or extend frontend views. These template files are usually written in Twig, the template engine used by Shopware 6. It has mandatory `storefront` folder, which should have exactly same file/folder structure as in Shopware's core storefront. Aditionally, we have created custom folder named `betterpayment` which contains Twig templates, that are used/included in components of storefront folder. Again better to check Shopware 6 developer documentation for how to extend storefront views. 
@@ -117,12 +116,6 @@ By effectively leveraging translatable properties, storefront snippets, and admi
 Apart from base and keys section, we have specific section for each of the Payment Method where configuration needs to be done. `config.xml` is the place to define these config options as provided in documentation. The configuration values entered by the shop owner are stored in the database and can be accessed by the plugin at runtime. Language support can be be added here by using `lang="de-DE"` attribute on title, label and helptext tags.  
 
 Unique key for each of the plugin configuration is added using `<name>` tag. We have specific helper class called `ConfigReader` which is implemented in order to fetch config values set by shop owner. That's why we are required to add this configuration key name to this class as constant variables. 
-
-## Whitelabels
-
-Whitelabel partners and their respective configurations are stored in `Resources/data/whitelabels.json` file. List of whitelabels are added in `Resources/config/config.xml` file to be chosen by shop owner (admin) when configuring the plugin.
-
-Currently only api_url parameter from .json file is used along with API keys which also added in plugin config. Later on, reference to corresponding whitelabel’s dashboard can be provided somewhere in admin panel of Shopware via dash_url parameter from the .json file.
 
 ## Composer file
 
@@ -256,31 +249,6 @@ public const PAYMENT_METHODS = [
 > bin/build-administration.sh
 > ```
 
-### How to add a new whitelabel?
-
-1. `src/Resources/data/whitelabels.json` - Pay attention to previously added json data, need to add new data with same structure. First key of the json data is shortname for the whitelabel. Better Payment tech team can provide you this value.
-
-```json
-"new_whitelabel": {
-  "test": {
-    "api_url": "https://testapi.new_whitelabel.de",
-    "dash_url": "https://testdashboard.new_whitelabel.de"
-  },
-  "production": {
-    "api_url": "https://api.new_whitelabel.de",
-    "dash_url": "https://dashboard.new_whitelabel.de"
-  }
-}
-```
-
-2. `src/Resources/config/config.xml` - That shortname from json data is required to be added here as drop-down value. Look for `<name>whiteLabel</name>` config name. This is single select input element, where options are list of whitelabels. So add new whitelabel option here to enable it to be choses by shop owner who is merchant of this whitelabel.  
-
-```xml
-<option>
-    <id>new_whitelabel</id>
-    <name>New whitelabel</name>
-</option>
-```
 
 ### How to add a new plugin configuration option?
 
