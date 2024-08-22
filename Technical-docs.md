@@ -168,25 +168,14 @@ All language strings are located in corresponding snippet files for both storefr
 
 2. Does this payment method require specific views before and/or after checkout page? If so, please refer to this(event subscribers/extended views) section to add views as required.
 
-3. Create a new payment method handler class in `PaymentHandler` folder. Depending on which type of payment method is it in Better Payment system, it should implement either `AsynchronousPaymentHandlerInterface` or `SynchronousPaymentHandlerInterface`. You can check Shopware 6 developer documentation for details in this. Also you can check already added payment methods for each type.
-
-4. It is also required to register this PaymentHandler class in `services.xml` with either `shopware.payment.method.async` or `shopware.payment.method.sync` tag
-```xml
-<service id="BetterPayment\PaymentHandler\CreditCardHandler">
-    ...
-
-    <tag name="shopware.payment.method.async" />
-</service>
-```
-
-5. Create a new payment method class in `PaymentMethod` folder. It should extend abstract `PaymentMethod.php` class, which should have following class structure taken from Credit Card payment method:
+3. Create a new payment method class in `PaymentMethod` folder. It should extend abstract `PaymentMethod.php` class, which should have following class structure taken from Credit Card payment method:
 
 ```php
 <?php declare(strict_types=1);
 
 namespace BetterPayment\PaymentMethod;
 
-use BetterPayment\PaymentHandler\CreditCardHandler;
+use BetterPayment\PaymentHandler\AsynchronousBetterPaymentHandler;
 
 class CreditCard extends PaymentMethod
 {
@@ -194,7 +183,7 @@ class CreditCard extends PaymentMethod
     public const SHORTNAME = 'cc';
 
     protected string $id = self::UUID;
-    protected string $handler = CreditCardHandler::class;
+    protected string $handler = AsynchronousBetterPaymentHandler::class;
     protected string $name = 'Credit Card';
     protected string $shortname = self::SHORTNAME;
     protected string $description = '';
