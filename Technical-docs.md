@@ -211,7 +211,7 @@ Explanation for some data variables:
 
 * `UUID` is uniquely generated and hard coded ID for this payment method to be stored in DB.
 * `SHORTNAME` is the key of payment method in Better Payment API.
-* `$handler` is the newly created payment method handler class in STEP 3.
+* `$handler` is the `AsynchronousBetterPaymentHandler` or `SynchronousBetterPaymentHandler` class that is responsible for Payment Gateway requests.
 * Other details should be kept and filled with proper data specific to new payment method.
 
 4. Class name from STEP 4 should be added to list of payment methods in `PaymentMethodInstaller.php` class:  
