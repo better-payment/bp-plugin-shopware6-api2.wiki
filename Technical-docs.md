@@ -214,7 +214,7 @@ Explanation for some data variables:
 * `$handler` is the newly created payment method handler class in STEP 3.
 * Other details should be kept and filled with proper data specific to new payment method.
 
-6. Class name from STEP 4 should be added to list of payment methods in `PaymentMethodInstaller.php` class:  
+4. Class name from STEP 4 should be added to list of payment methods in `PaymentMethodInstaller.php` class:  
 
 ```php
 public const PAYMENT_METHODS = [
@@ -229,7 +229,7 @@ public const PAYMENT_METHODS = [
     ];
 ```
 
-7. Finally, go and add payment method specific refund card info to snippet (lang) files under `betterpayment.refund.labels.paymentMethodsInfo` key and utilize it in refund card html file:
+5. Finally, go and add payment method specific refund card info to snippet (lang) files under `betterpayment.refund.labels.paymentMethodsInfo` key and utilize it in refund card html file:
 * admin snippets: `src/Resources/app/administration/src/snippet`
 * refund card html file: `src/Resources/app/administration/src/refund/refund-card.html.twig`
 
