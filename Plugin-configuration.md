@@ -69,3 +69,10 @@ To help you make the most of these settings, we have provided a detailed explana
 |BIC(optional)||Required if the setting above is ON|
 |Require customers agree to risk check processing|OFF|If you turn this flag on, we will require the customer to agree to the risk check processing in the checkout page. Without agreement, payments will not go through. You can turn this field off, in case you provide it as part of your terms and conditions|
 | Automatically capture transaction when order invoice document is sent |OFF|When order's invoice document is sent, plugin will automatically capture the order's transaction in API. You can also capture transactions manually, by turning this flag off.|
+
+### Apple Pay Configuration
+
+|Config|Default|Description|
+|---|---|---|
+|3DS Enabled|ON|Enable 3DS where applicable to a transaction.|
+|Supported Networks|VISA, MASTERCARD|Card schemes you would like to support.|
