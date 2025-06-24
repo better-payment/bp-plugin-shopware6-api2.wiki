@@ -76,3 +76,15 @@ To help you make the most of these settings, we have provided a detailed explana
 |---|---|---|
 |3DS Enabled|ON|Enable 3DS where applicable to a transaction.|
 |Supported Networks|VISA, MASTERCARD|Card schemes you would like to support.|
+
+### Google Pay Configuration
+
+|Config|Default|Description|
+|---|---|---|
+|Gateway ID|processingpagateq|This field represents the gateway name|id configured on your account to process Google Pay transactions. You can get this during on-boarding with Deutsche Bank / Better Payment.|
+|Gateway Merchant ID||This field represents gateway merchant ID configured on your account to process Google Pay transactions. You can get this during on-boarding with Deutsche Bank / Better Payment.|
+|Merchant ID||This field represents merchant ID configured on your account to process Google Pay transactions. You can get this during on-boarding with Deutsche Bank / Better Payment.|
+|Merchant name||This field represents the presentation name of the merchant displayed once the Google Pay button is clicked. Provide a name you would like your customers to see.|
+|Allowed Card Networks|VISA, MASTERCARD|This refer to the card networks (schemes) that Google Pay can process transactions with.|
+|Allowed Auth Methods|PAN_ONLY, CRYPTOGRAM_3DS|Fields supported to authenticate a card transaction|
+
