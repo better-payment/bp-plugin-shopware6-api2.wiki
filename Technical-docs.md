@@ -219,8 +219,6 @@ Explanation for some data variables:
 ```php
 public const PAYMENT_METHODS = [
         CreditCard::class,
-        Paydirekt::class,
-        Sofort::class,
         Paypal::class,
         SEPADirectDebit::class,
         SEPADirectDebitB2B::class,
