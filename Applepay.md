@@ -8,6 +8,8 @@ However, during on-boarding, you will have to have the domain association file w
 
 `https://${yourdomain}/.well-known/apple-developer-merchantid-domain-association.txt`
 
+Our on-boarding team will provide them to you.
+
 Then, you will have to provide us your domains, both for test and production, so we can add it to the approved list.
 
 ## Payment Flow
