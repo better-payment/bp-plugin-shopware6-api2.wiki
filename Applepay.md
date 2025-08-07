@@ -4,9 +4,11 @@ Make sure the plugin is installed, payment method is added to your sales channel
 
 Make sure you have completed onboarding with our onboarding team. This is a managed Apple Pay solution, where you do not need to create or maintain encryption certificates.
 
-However, during onboarding, you will have to have the domain association file within your shop as:
+However, during on-boarding, you will have to have the domain association file within your shop as:
 
 `https://${yourdomain}/.well-known/apple-developer-merchantid-domain-association.txt`
+
+Then, you will have to provide us your domains, both for test and production, so we can add it to the approved list.
 
 ## Payment Flow
 
